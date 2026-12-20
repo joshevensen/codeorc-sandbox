@@ -6,6 +6,8 @@ Throwaway repo for testing the CodeOrc dispatcher. Not a real product.
 - Labels: `ready` (may be picked up), `in-progress` (claimed by a session), `needs-input` (waiting on Josh), `risk:low|med|high`.
 - One issue per branch and PR. Reference the issue with `Closes #N`.
 - Run `npm test` before opening a PR. CI must pass before merge.
+- After merging, remove the `ready` and `in-progress` labels from the issue (it should close via `Closes #N`).
+- Branch names: `claude/issue-N-short-slug`. Push only the PR's branch; don't leave extra branches behind.
 - Risk policy:
   - `risk:low`: use your judgment, merge (squash) when CI passes.
   - `risk:med`: merge when CI passes; list decisions made in the PR body.
